@@ -1,0 +1,30 @@
+{
+  "name": "scraper-oefa-tfa",
+  "version": "1.0.0",
+  "description": "Scraper en TypeScript (sin browser automation) para el Repositorio Digital de OEFA - Resoluciones del Tribunal de Fiscalizacion Ambiental",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "scrape": "ts-node src/main.ts",
+    "scrape:sample": "ts-node src/main.ts --max-pages=2",
+    "retry-failed": "ts-node src/main.ts --retry-only",
+    "clean": "rm -rf dist data/*.json pdfs/*"
+  },
+  "keywords": ["scraper", "oefa", "typescript", "cheerio", "axios"],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "axios-cookiejar-support": "^5.0.3",
+    "cheerio": "^1.0.0",
+    "p-limit": "^3.1.0",
+    "tough-cookie": "^4.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/tough-cookie": "^4.0.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
